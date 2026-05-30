@@ -1,0 +1,30 @@
+# Clinic-CMS
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Environment
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+frontend/node_modules/
+frontend/dist/
+data/
+logs/
+*.db
